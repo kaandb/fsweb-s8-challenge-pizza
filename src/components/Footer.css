@@ -1,0 +1,104 @@
+.footer {
+  background-color: #292929;
+}
+
+.footer-container {
+  display: flex;
+  max-width: 1080px;
+  justify-content: center;
+  padding: 2rem;
+  margin: 0 auto;
+  gap: 2rem;
+}
+
+.footer-logo {
+  font-family: "Londrina Solid";
+  color: white;
+  font-size: 3rem;
+}
+
+.footer-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.info-item {
+  display: flex;
+  font-family: "Barlow";
+  color: white;
+  align-items: center;
+  gap: 1rem;
+}
+
+.info-item img {
+  width: 2rem;
+  height: 2rem;
+}
+
+.footer-middle h3,
+.footer-right h3 {
+  color: white;
+  font-family: "Barlow";
+  font-weight: 500;
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer-middle ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-middle li {
+  color: white;
+  font-family: "Barlow";
+  font-weight: 400;
+  font-size: 1.2rem;
+}
+
+.insta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 25rem;
+}
+
+.insta img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.footer-bottom {
+  border-top: 1px solid white;
+  padding: 1.5rem 0;
+  display: flex;
+  align-items: center;
+}
+
+.footer-bottom p {
+  color: white;
+  font-family: "Barlow";
+  font-weight: 400;
+  font-size: 1rem;
+  margin-left: 2rem;
+}
+
+@media (max-width: 540px) {
+  .footer-container {
+    flex-direction: column;
+  }
+
+  .insta {
+    width: 100%;
+  }
+}
